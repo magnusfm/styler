@@ -1,0 +1,6 @@
+interface:
+  display_name: "Styler"
+  short_description: "Shape and compare interface designs"
+
+policy:
+  allow_implicit_invocation: false

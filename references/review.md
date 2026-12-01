@@ -1,20 +1,23 @@
 # Review
 
-Use the relevant checks. Report issues as **location → observed effect → proposed or applied fix**. Cite code locations when useful and include a reproduction for interaction or layout behavior.
+Use the checks relevant to the request and its primary path. Use the [usability principles](patterns.md#usability-principles) to connect observed friction to a specific decision. Report the highest-impact findings first. For each, give the location, observed effect, reproduction where relevant, and proposed or applied fix. Flag checks you could not run.
 
 | Check | What to exercise |
 | --- | --- |
-| Primary outcome | Complete the main task using meaningful content. For a showcase or marketing page, ask someone to describe the subject or offer and find the next action |
+| Primary outcome | Complete the main task using meaningful content. When observing a user, give them the task without naming the control or path |
 | Layout | Check narrow and wide widths, text zoom, longer labels and realistic data. Check reading order, visible focus, sticky regions and touch controls |
+| Action discoverability | Before hover or tap, check whether people can distinguish links and buttons from static content. Look for false targets where static elements reuse the same cues. [NN/G eye-tracking study](https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/) |
 | Interaction | Test loading, empty, error and success where possible. Recover from one failure. Check Back state and whether a repeated action does the same predictable thing |
 | Accessibility | Exercise keyboard navigation, focus order and return, accessible control names and perceivable status. Check contrast against the real background, including images and enabled themes |
 | Motion | Enable reduced motion. Check that the same information, primary actions and feedback remain available. Try interrupting routine transitions |
-| Art direction | Review the opening and narrow composition. Check that the visual choice has a reason in the brief, that hierarchy survives without decorative accents and that the strongest emphasis serves the job |
+| Art direction | Review the opening and narrow composition. Check that the strongest emphasis serves the job. Ask what the design communicates or makes memorable and record that evidence separately from task completion. [Study of aesthetics and perceived usability](https://www.ise.bgu.ac.il/faculty/noam/papers/00_nt_ask_di_iwc.pdf) |
 | Handoff | Check that implementation matches the chosen layout, behavior and reusable values. When available, run the project’s token validation and browser checks |
 
 A token linter can check the design file and some value relationships. Rendered contrast, accessibility, responsive behavior and task success need checks on the actual interface. For WCAG AA text contrast, use the thresholds and exceptions in [WCAG 2.2 contrast minimum](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum).
 
-### Detailed golden rules
+**Example finding.** On the narrow overdue-case detail, “Resolve” looks like the adjacent status text until hover. On touch, the action is hard to distinguish before tapping. Use the queue's existing labeled button treatment and retest finding and activating it by touch and keyboard.
+
+### Detailed checks
 
 #### Hierarchy and visual design
 

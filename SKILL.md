@@ -1,38 +1,37 @@
 ---
 name: styler
 description: Shape and compare design directions for websites and software interfaces.
-disable-model-invocation: true
 ---
 
 # Styler
 
-Produce deliberately crafted interfaces with a clear vision carried through information, interaction, and visual design. Let the surface's primary user outcome settle trade-offs. Every element should earn its place. Apply accessibility throughout.
+Help the audience complete its primary task and make the interface recognizable through its actual content, workflow, and assets. Apply accessibility throughout. Use the [usability principles](references/patterns.md#usability-principles) when they change a decision about what users recognize, control, or recover from.
 
 ## Route the request
 
-- **New surface or major redesign.** Run the approval workflow below. For mixed projects, choose the archetype per surface.
-- **Scoped edit.** Inspect the affected UI, neighboring screens, components, and design guidance. Apply only the relevant design guidance. Complete when the requested change works through its ordinary entry point and has a focused check.
-- **Review.** Use [review](references/review.md). Exercise the primary path and report prioritized findings with location, observed effect, and a concrete fix. Apply fixes when requested.
+- **New surface or major redesign.** Use the workflow below when defining a new surface or rethinking what leads, how users navigate, or how the main task works. The deliverable is an approved design handoff. For mixed projects, choose the archetype per surface.
+- **Scoped edit.** When the existing design can absorb the change, inspect the affected UI and its closest relevant precedent. Apply the edit, verify the changed state through its ordinary entry point, and report the result. For a filtered empty-state heading, apply a filter with no matches and exercise the existing clear action.
+- **Review.** Use [review](references/review.md) to exercise the relevant path and report prioritized findings backed by observations. Apply fixes when requested.
 
-Preserve established tokens, terminology, and reusable components unless the requested direction requires changing them. Explore changes to functionality when they serve the primary outcome. Explicitly identify proposed changes to permissions, available actions, or product rules for user approval before treating them as commitments. Keep prototype effects local and reversible.
+Preserve established tokens, terminology, reusable components, and product rules within the requested scope. Label proposed changes to permissions, available actions, or product rules and get explicit approval before treating them as commitments. For major work, raise those decisions in the existing approval steps. For scoped work, ask only when the requested result depends on an unresolved decision about scope or behavior.
 
 ## 1. Establish intent and propose directions
 
-Read [archetypes](references/archetypes.md) for whole-surface work and [design levers](references/design-levers.md) when shaping directions. Inspect the available content, assets, and project design guidance. Identify the audience, primary job, and constraint that matters most. Recommend an archetype and name the outcome it prioritizes. Resolve archetype ambiguity with the user only when it would materially change the directions. Use [layout](references/layout.md) for composition or responsive hierarchy and [patterns](references/patterns.md) for recurring interactions.
+Inspect the available content, assets, and project design guidance. Name the audience, primary task, main constraint, and observable sign of success. Choose an [archetype](references/archetypes.md) and explain which outcome wins when goals compete. Use [layout](references/layout.md) for navigation and visual hierarchy and [patterns](references/patterns.md) to solve recurring interaction problems. Carry reversible assumptions into the comparison. Ask before proposing directions only if an unresolved choice would materially change the task, scope, or viable directions.
 
-Propose three structurally distinct directions for the same brief. Give each a lead idea, the concrete changes a person would see or experience, and its main trade-off. Keep the primary job and representative content comparable. Recommend the strongest fit and explain why.
+Use [compare directions](references/design-levers.md#compare-directions) to propose three structurally distinct ways to complete the same representative task. Describe what people notice first, how they proceed, a concrete choice grounded in the content or workflow, and the main trade-off. Recommend the strongest fit and explain why.
 
 **First approval.** Stop once the three directions are ready to compare. Proceed to prototype when the user explicitly approves the set or specifies an approved revision.
 
 ## 2. Compare in the browser
 
-Follow [prototype handoff](references/prototype.md) after the first approval. Build switchable variants in the requested project context using the same representative content and task. Render the visual and interaction details needed to judge the options, including the narrow composition when it matters. Verify the preview opens, each option can be reached directly and through the switcher, and the decision-critical details are visible. Share how to open it and ask the user to pick or combine options.
+Follow [prototype handoff](references/prototype.md) to build and verify the approved variants on the same task and content. Share the working preview, any missing evidence, and the choice it supports. Ask which direction should lead and whether any element from another direction would help.
 
 ## 3. Present the decision brief
 
-After the user picks a direction or combination, summarize what leads, what gets less emphasis, which choices carry forward, and why they serve the primary outcome. Call out material product-rule changes, asset dependencies, and unresolved behavior. If a combination introduces meaningful uncertainty, show the combined result before seeking approval.
+After the user picks a direction, use [combine directions](references/design-levers.md#combine-directions) when they want elements from another option. If the combination raises a trade-off that affects the choice, show it in the existing prototype before presenting the brief. Summarize what leads, what gets less emphasis, which choices carry forward, and why. Include material product-rule changes, asset dependencies, and unresolved behavior. Fold routine refinements into the brief.
 
-**Final approval.** Present the brief and wait for explicit approval. Selection of a variant is input to this brief. If the user changes the brief, confirm the revised version before finalizing.
+**Final approval.** Present the brief and wait for explicit approval. A variant selection starts the brief. If feedback changes a decision or its trade-off, ask for approval of the revised brief. Apply wording and formatting corrections within the approved decisions.
 
 ## 4. Deliver the design handoff
 

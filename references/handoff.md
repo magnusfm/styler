@@ -5,7 +5,7 @@ Write this after the final approval. Use `DESIGN.md` for a new standalone design
 ## What to record
 
 1. **Intent.** Name the audience, surface, archetype, primary outcome, and approved direction. Note trade-offs that a builder needs to preserve.
-2. **Design.** Specify the lead, hierarchy, grouping, and wide and narrow arrangements. Describe relevant behavior, copy, typography, color, imagery, motion, and timing. Use the decision rows below for choices that affect what people see, understand, or can do.
+2. **Design.** Specify the lead, navigation and return paths, hierarchy, and wide and narrow arrangements. Describe relevant behavior, feedback, and recovery. Use [brand decisions](design-levers.md#brand-decisions-to-specify) for new or changed visual and voice choices. Use the decision rows below for choices that affect what people see, understand, or can do.
 3. **Assets.** Specify the role, subject, placement, crop, and responsive treatment of important assets. Mark supplied assets and identify remaining asset needs. Link approved assets when available.
 4. **Acceptance.** Give an observable browser check for each important choice and a reviewer prompt for an aesthetic intention. Cover the primary path, narrow composition, keyboard, relevant recovery, and reduced motion when applicable. Distinguish prototype observations from pending implementation checks.
 5. **Evidence.** Link the chosen variant or combined preview and record material user-approved changes to functionality or rules.

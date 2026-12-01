@@ -1,10 +1,27 @@
 # Patterns and design rules
 
+## Usability principles
+
+Use these prompts where they change the design. Compare the trade-off and carry the relevant checks into review.
+
+| Principle | Design decision | Example and check |
+| --- | --- | --- |
+| Consistency | Give recurring actions predictable labels, cues, and behavior. Use product and platform conventions people already know. Vary density and composition by task. Reserve departures from an established pattern for a meaningful difference, such as a consequence that needs extra attention. | Use “Resolve” in row and detail views and “Case resolved” in feedback. Keep the portfolio's navigation and voice familiar as it moves from a spacious opening to a denser case study. |
+| Universal usability | Keep the core path available across input methods, viewport sizes, language needs, and experience levels. Provide help or shortcuts when they improve the task. | Show a labeled action for newcomers and an optional shortcut for repeat users. Test the labeled path by keyboard and touch, with long text and zoom. |
+| Feedback | Match the response to the action's frequency and consequence. Put status where the change happens and make meaningful asynchronous results perceivable. | A saved status gets a local acknowledgement. If the record disappears from the filter, announce the result and place focus at the next useful target. |
+| Closure | Give a meaningful sequence an identifiable finish, visible outcome, and a clear next action where useful. | After a batch update, show how many records updated and how many still need attention. Check that the user can tell where work remains. |
+| Error prevention and recovery | Clarify the target and consequence before a risky change. Preserve valid input and explain how to recover from a failure. | Show selected count and scope before a bulk update. Simulate a denied or failed update and check that the user can identify and retry eligible records. |
+| Reversal | Use cancel, back, or undo at the level where users need to recover. Verify what reversal actually restores. Use confirmation when a serious consequence cannot be reversed. | If reopening is supported, check that Undo restores the prior status and shows where the case went. |
+| User control | Keep commands predictable, make automation visible, and let people start, stop, or leave flows where the task allows. | Let an agent choose “Next case” or “Back to queue” after a save. Verify that focus and selection stay predictable. |
+| Memory load | Put the needed facts at the decision point and retain relevant context between views. | Carry the active filter, record identity, and scroll position across queue and detail. Test resuming the task after opening a case. |
+
+Adapted from [Ben Shneiderman's Eight Golden Rules of Interface Design](https://www.cs.umd.edu/users/ben/goldenrules.html).
+
 ### Twelve reusable interaction patterns
 
 | Use when | Pattern | Build rule | Verify |
 | --- | --- | --- | --- |
-| Users process a queue of records | Queue → detail → queue | Keep filters and sort near the list. Restore scroll and focus to the record row when users return. | Open a record from a filtered list, update it and return to the same working position. |
+| Users process a queue of records | Queue → detail → queue | Preserve filter, sort, and scroll. Return focus to the origin row if it remains. Otherwise use a nearby result or the results heading when the list is empty. | Resolve the last visible match and confirm the outcome, useful focus, and retained filters. Repeat with remaining results. |
 | Users act on selected records | Selection toolbar | Show the selected count and available actions on selection. State whether selection covers the page or every match. | Change pages or filters. The action scope is still clear. |
 | A decision requires comparison | Metric → comparison → detail | Put unit, interval and baseline beside the value. Carry the time range and filters into drill-down. | Open the detail and confirm it describes the same data slice. |
 | A task has meaningful stages | Guided flow | Group inputs by user goal. Show progress when the path is known. Keep answers when users go back. | Go back, correct an answer and complete the flow. |
@@ -16,20 +33,6 @@
 | Behavior explains a product better than prose | Demo with fallback | Show one realistic task. Provide a clear start or play control and a static alternative. | Explain the outcome using the fallback alone. |
 | Users browse a large collection | Search → results → detail | Keep the query and filters visible. Show useful distinctions in result labels. Restore list position on return. | Find an item and return without rebuilding the query. |
 | The subject benefits from a visual story | Editorial sequence | Lead with one characteristic asset. Give each section a reason to exist. Keep the full story in reading order. | Read all sections and reach details with effects disabled. |
-
-### Translate intent into choices
-
-Use **context → archetype → desired outcome or trait → design choice → check**.
-
-| Descriptor | Meaning | Example |
-| --- | --- | --- |
-| Subtype | A recognizable kind of surface | Webshop product detail |
-| Trait | What the interface should communicate | Transparent, refined, energetic |
-| Style direction | The visual approach | Editorial, photographic, utilitarian |
-| Pattern | Recurring interaction or composition | Variant selection, queue/detail, guided flow |
-| Element or device | Concrete UI used to execute a choice | Size guide, thin metallic divider, saturated accent |
-
-Suggest a few tags that follow from the brief. Translate each selected tag into a real choice. A trait can change layout, behavior, typography, color, imagery or motion. Use more than one device only when each serves the intended effect. Useful aesthetic associations are hypotheses to review. Behavioral checks should be observable in the browser.
 
 ### Fourteen starting rules
 
